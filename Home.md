@@ -19,9 +19,8 @@ Developing:
 7. [Serpentine](UngolTales---Serpentine)
 
 Suggestions/upcoming:
-* Pac-Man - Morgan?
+* Pac-Man
 * Pengo
 * Nebulus
 * Forbidden Forrest ("perfect view" + original contains archer, spiders and skeletons)
-* Wolfenstein - Morgan?
 * Bubble Witch
