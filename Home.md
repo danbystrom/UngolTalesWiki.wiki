@@ -22,5 +22,6 @@ Suggestions/upcoming:
 * Pac-Man
 * Pengo
 * Nebulus
+* Pooyan
 * Forbidden Forrest ("perfect view" + original contains archer, spiders and skeletons)
 * Bubble Witch
